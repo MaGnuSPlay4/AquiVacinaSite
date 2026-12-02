@@ -447,7 +447,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
                             <th class="LetraCad3">
                                 Público
-                            </th>
+                            </th>                     
 
                         </tr>
 
@@ -519,18 +519,26 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                                     >
                                 ";
 
-                                echo "<td>" . $TipoAlerta_HTML . "
-                                    <button
-                                        type='button'
-                                        class='BotaoExcluirAlerta'
-                                        onclick='excluirAlerta(this, event)'
-                                    >X</button>
-                                </td>";
+                                echo "<td>" . $TipoAlerta_HTML . "</td>";
 
                                 echo "<td>" . $Mensagem_HTML . "</td>";
 
-                                echo "<td>" . $Publico_HTML . "</td>";
+                                echo "
+                                    <td>
+                                        <div class='ConteudoAlerta'>
+                                            <span>$Publico_HTML</span>
 
+                                            <button
+                                                type='button'
+                                                class='BotaoExcluirEstoque'
+                                                onclick='excluirAlerta(this, event)'
+                                            >
+                                                X
+                                            </button>
+                                        </div>
+                                    </td>
+                                ";
+                            
                                 echo "</tr>";
 
                             }

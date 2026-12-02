@@ -1141,27 +1141,17 @@ button:hover {
 
 .TabelaAlerta th:nth-child(1),
 .TabelaAlerta td:nth-child(1) {
-  width: 15%;
+    width: 25%;
 }
 
 .TabelaAlerta th:nth-child(2),
 .TabelaAlerta td:nth-child(2) {
-  width: 30%;
+    width: 45%;
 }
 
 .TabelaAlerta th:nth-child(3),
 .TabelaAlerta td:nth-child(3) {
-  width: 20%;
-}
-
-.TabelaAlerta th:nth-child(4),
-.TabelaAlerta td:nth-child(4) {
-  width: 20%;
-}
-
-.TabelaAlerta th:nth-child(5),
-.TabelaAlerta td:nth-child(5) {
-  width: 15%;
+    width: 30%;
 }
 
 .TabelaAlerta td {
@@ -1183,28 +1173,6 @@ button:hover {
   left: 215px;
   top: 515px;
 }
-
-.BotaoExcluirAlerta {
-  float: right;
-  width: 25px;
-  height: 25px;
-  padding: 0;
-  margin-left: 8px;
-  border: none;
-  border-radius: 5px;
-  background-color: #0656af;
-  color: white;
-  font-weight: bold;
-  cursor: pointer;
-  position: relative;
-  top: 0;
-  left: 718px;
-}
-
-.BotaoExcluirAlerta:hover {
-  background-color: #174f91;
-}
-
 
 /* FUNDO DO PERFIL */
 .Perfil {
@@ -1333,14 +1301,29 @@ button:hover {
   bottom: 5px;
 }
 
-.TabelaAlerta td {
+.TabelaAlerta td:last-child {
     position: relative;
-    padding-right: 40px !important;
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px 6px !important;
 }
 
-.BotaoExcluirAlerta {
-    position: absolute;
-    right: 8px;
-    top: 50%;
-    transform: translateY(-50%);
+.ConteudoAlerta {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    gap: 8px;
 }
+
+.ConteudoAlerta span {
+    flex: 1;
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+}
+
+
+
